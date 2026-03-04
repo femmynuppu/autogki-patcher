@@ -1,0 +1,3797 @@
+
+> autogki_patcher@0.1.0 tauri
+> tauri dev
+
+     Running BeforeDevCommand (`npm run dev`)
+
+> autogki_patcher@0.1.0 dev
+> vite
+
+
+  [32m[1mVITE[22m v6.4.1[39m  [2mready in [0m[1m475[22m[2m[0m ms[22m
+
+  [32mΓ₧£[39m  [1mLocal[22m:   [36mhttp://localhost:[1m1420[22m/[39m
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info Watching C:\Users\Qin\.gemini\antigravity\scratch\autogki_patcher\src-tauri for changes...
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.69s
+     Running `target\debug\autogki_patcher.exe`
+[DEBUG] Found binary at: \\?\C:\Users\Qin\.gemini\antigravity\scratch\autogki_patcher\src-tauri\target\debug\resources\bin\win\adb.exe
+[DEBUG] Found binary at: \\?\C:\Users\Qin\.gemini\antigravity\scratch\autogki_patcher\src-tauri\target\debug\resources\bin\win\fastboot.exe
+[DEBUG] Found binary at: \\?\C:\Users\Qin\.gemini\antigravity\scratch\autogki_patcher\src-tauri\target\debug\resources\bin\win\adb.exe
+[DEBUG] Found binary at: \\?\C:\Users\Qin\.gemini\antigravity\scratch\autogki_patcher\src-tauri\target\debug\resources\bin\win\adb.exe
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+3  |  @tailwind utilities;
+4  |  
+5  |  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+6  |  
+7  |  :root {
+[DEBUG] Found binary at: \\?\C:\Users\Qin\.gemini\antigravity\scratch\autogki_patcher\src-tauri\target\debug\resources\bin\win\adb.exe
+[DEBUG] Found binary at: \\?\C:\Users\Qin\.gemini\antigravity\scratch\autogki_patcher\src-tauri\target\debug\resources\bin\win\fastboot.exe
+[DEBUG] Found binary at: \\?\C:\Users\Qin\.gemini\antigravity\scratch\autogki_patcher\src-tauri\target\debug\resources\bin\win\adb.exe
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.48s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.47s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.59s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.44s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.45s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.55s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.54s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.52s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.54s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.54s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.55s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.52s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.48s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.47s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.49s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.49s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.47s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.47s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.48s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.51s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.52s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.52s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.51s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.48s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.47s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.46s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.49s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.48s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.53s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.52s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.49s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.46s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.51s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.57s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.52s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.52s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.63s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.56s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.52s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.43s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.46s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.43s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.43s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.45s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.48s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.42s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.44s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.45s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.45s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.42s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+warning: unused import: `Runtime`
+ --> src\commands\patch.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Runtime`
+ --> src\commands\flash.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\adb.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\fastboot.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\apk.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\commands\device.rs:1:24
+  |
+1 | use tauri::{AppHandle, Runtime};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\device.rs:2:24
+  |
+2 | use tauri::{AppHandle, Runtime, Emitter};
+  |                        ^^^^^^^
+
+warning: unused import: `Runtime`
+ --> src\subprocess.rs:4:24
+  |
+4 | use tauri::{AppHandle, Runtime, Emitter, Manager};
+  |                        ^^^^^^^
+
+warning: enum `ApkType` is never used
+ --> src\commands\apk.rs:7:10
+  |
+7 | pub enum ApkType {
+  |          ^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `exit_code` is never read
+  --> src\subprocess.rs:10:9
+   |
+ 6 | pub struct SubprocessResult {
+   |            ---------------- field in this struct
+...
+10 |     pub exit_code: i32,
+   |         ^^^^^^^^^
+
+warning: `autogki_patcher` (lib) generated 10 warnings (run `cargo fix --lib -p autogki_patcher` to apply 8 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.45s
+     Running `target\debug\autogki_patcher.exe`
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info File src-tauri\out.txt changed. Rebuilding application...
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
